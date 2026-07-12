@@ -114,3 +114,4 @@ class TestProviderErrorMessages:
 
         result = _collect(client.stream("prompt"))
         assert "fallback ok" in result
+ 

@@ -86,3 +86,4 @@ class TestParseIssueUrl:
     def test_plain_text_raises(self, client):
         with pytest.raises(ValueError):
             client._parse_issue_url("not a url at all")
+ 

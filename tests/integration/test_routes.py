@@ -219,3 +219,4 @@ class TestPRDraftRoute:
         r = client.post("/api/pr-draft", json={"diff": "   "})
         body = _stream_body(r)
         assert "diff" in body.lower() or "required" in body.lower()
+ 

@@ -272,3 +272,4 @@ class TestPRDraftAgent:
         agent = PRDraftAgent()
         result = _run(agent.run("this is not a valid diff format at all"))
         assert "⚠️" in result
+ 

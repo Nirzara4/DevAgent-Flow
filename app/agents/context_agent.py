@@ -178,3 +178,4 @@ Be specific and actionable. Reference file paths and function names where possib
                 "Check that the URL points to a public GitHub issue.\n"
             )
         return f"⚠️ Could not fetch issue: {exc}\n"
+ 

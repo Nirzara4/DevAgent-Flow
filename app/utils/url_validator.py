@@ -101,3 +101,4 @@ def validate_fetch_url(url: str) -> str:
                 )
 
     return url
+ 

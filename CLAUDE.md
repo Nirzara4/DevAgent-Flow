@@ -97,3 +97,4 @@ The UI uses the Catppuccin Mocha color palette injected via `frontend/styles/moc
 | POST | `/api/pr-draft` | `diff`, `issue_number?` | Raw `git diff` output |
 
 All responses are `text/plain` streamed chunks.
+ 

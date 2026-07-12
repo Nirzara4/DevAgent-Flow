@@ -42,3 +42,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Removed
 - `gitpython` dependency (was listed in requirements but never imported)
 - Inconsistent `Together AI` references replaced with correct `OpenRouter` throughout
+ 

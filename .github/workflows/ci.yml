@@ -61,3 +61,4 @@ jobs:
           cache: pip
       - run: pip install black
       - run: black --check app/ tests/ run.py
+ 

@@ -31,3 +31,4 @@ def boilerplate_route():
     logger.info("Boilerplate Agent request (style_ref=%s)", bool(style_ref))
     agent = BoilerplateAgent()
     return agent_stream_response(agent.run(description, style_ref=style_ref))
+ 

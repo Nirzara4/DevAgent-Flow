@@ -193,3 +193,4 @@ class LLMClient:
         else:
             logger.error("%s error: %s", provider, exc)
             yield f"⚠️ {provider} error: {exc}\n\n"
+ 

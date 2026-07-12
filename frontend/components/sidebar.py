@@ -129,3 +129,4 @@ def add_recent_run(agent_key: str, preview: str):
     # Keep only last 10
     if len(st.session_state.recent_runs) > 10:
         st.session_state.recent_runs = st.session_state.recent_runs[-10:]
+ 

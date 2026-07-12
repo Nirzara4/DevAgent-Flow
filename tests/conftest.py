@@ -52,3 +52,4 @@ def mock_llm_stream(mocker):
 
     mocker.patch("app.utils.llm_client.LLMClient.stream", side_effect=_stream)
     return _stream
+ 

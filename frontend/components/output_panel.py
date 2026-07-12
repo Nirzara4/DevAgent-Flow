@@ -78,3 +78,4 @@ def render_empty_state(agent_label: str) -> None:
         "</div>",
         unsafe_allow_html=True,
     )
+ 

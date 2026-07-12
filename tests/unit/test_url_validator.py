@@ -122,3 +122,4 @@ class TestDnsErrors:
         mocker.patch("socket.getaddrinfo", return_value=[])
         with pytest.raises(ValueError, match="no addresses"):
             validate_fetch_url("https://empty.example.com/")
+ 

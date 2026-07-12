@@ -95,3 +95,4 @@ class DiffParser:
             for f in files
         ]
         return header + "\n\nFiles:\n" + "\n".join(file_lines)
+ 

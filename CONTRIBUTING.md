@@ -80,3 +80,4 @@ Use the **Bug Report** issue template. Include:
 ## Security
 
 Do **not** open a public issue for security vulnerabilities. Email the maintainer directly instead.
+ 

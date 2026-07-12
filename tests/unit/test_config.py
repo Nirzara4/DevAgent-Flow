@@ -41,3 +41,4 @@ class TestConfigValidate:
 
     def test_max_content_length_is_positive(self):
         assert Config.MAX_CONTENT_LENGTH > 0
+ 

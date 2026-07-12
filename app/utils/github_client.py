@@ -167,3 +167,4 @@ class GitHubClient:
                 "Expected format: https://github.com/owner/repo/issues/N"
             )
         return match.group(1), match.group(2), int(match.group(3))
+ 

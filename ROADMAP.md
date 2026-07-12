@@ -43,3 +43,4 @@ can be deployed as a shared service without users supplying their own keys.
 `gitpython` was removed because it was listed as a dependency but never used.
 A future **Local Diff Agent** could use it to extract `git diff` output
 programmatically instead of requiring users to paste it.
+ 
