@@ -20,7 +20,7 @@ Config.validate()
 app = create_app()
 
 if __name__ == "__main__":
-    print(f"\n🚀  DevFlow Agent backend → http://localhost:{Config.FLASK_PORT}")
+    print(f"\n DevFlow Agent backend -> http://localhost:{Config.FLASK_PORT}")
     print("    Frontend command:  streamlit run frontend/streamlit_app.py\n")
     app.run(
         host="127.0.0.1",  # localhost only; use 0.0.0.0 only inside Docker
