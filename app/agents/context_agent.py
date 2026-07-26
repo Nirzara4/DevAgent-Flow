@@ -179,3 +179,4 @@ Be specific and actionable. Reference file paths and function names where possib
             )
         return f"⚠️ Could not fetch issue: {exc}\n"
  
+

@@ -114,3 +114,4 @@ class DocFetcher:
             return text[:MAX_CONTENT_LENGTH] + "\n\n[... content truncated ...]"
         return text
  
+

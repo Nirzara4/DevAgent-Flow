@@ -192,3 +192,4 @@ class TestSSRFGuardCalled:
         mock_validate.assert_called_once_with(TEST_URL)
         mock_get.assert_not_called()  # HTTP must NOT be called if validation fails
  
+

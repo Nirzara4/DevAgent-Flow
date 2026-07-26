@@ -39,3 +39,4 @@ def convert_webp_to_mp4(webp_path, mp4_path):
 
 if __name__ == '__main__':
     convert_webp_to_mp4('boilerplate_agent_demo.webp', 'boilerplate_agent_demo.mp4')
+

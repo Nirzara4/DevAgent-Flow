@@ -384,3 +384,4 @@ def get_agent_header_css(agent_key: str) -> str:
     color = AGENT_COLORS.get(agent_key, COLORS["mauve"])
     return f"background: linear-gradient(90deg, {color}, transparent);"
  
+

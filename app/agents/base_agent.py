@@ -57,3 +57,4 @@ class BaseAgent(ABC):
             logger.exception("%s encountered an LLM error", self.__class__.__name__)
             yield f"\n⚠️ LLM error: {exc}"
  
+

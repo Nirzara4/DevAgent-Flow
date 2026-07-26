@@ -52,3 +52,4 @@ def render_agent_header(agent_key: str, status: str = "idle"):
     """Render the agent header card with status indicator."""
     st.markdown(agent_header_html(agent_key, status), unsafe_allow_html=True)
  
+

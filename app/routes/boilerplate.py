@@ -32,3 +32,4 @@ def boilerplate_route():
     agent = BoilerplateAgent()
     return agent_stream_response(agent.run(description, style_ref=style_ref))
  
+

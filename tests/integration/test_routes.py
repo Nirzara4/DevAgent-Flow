@@ -220,3 +220,4 @@ class TestPRDraftRoute:
         body = _stream_body(r)
         assert "diff" in body.lower() or "required" in body.lower()
  
+
